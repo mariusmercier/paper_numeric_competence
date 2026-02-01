@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.21)  21 JAN 2026 11:38
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.27)  1 FEB 2026 14:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -6,7 +6,7 @@ entering extended mode
 **"/Users/mariusmercier/Desktop/02. Coding/02. Competence/paper_numeric_competence/cogsci_short_submission/cogsci_full_paper.tex"
 (/Users/mariusmercier/Desktop/02. Coding/02. Competence/paper_numeric_competence/cogsci_short_submission/cogsci_full_paper.tex
 LaTeX2e <2025-11-01>
-L3 programming layer <2026-01-10>
+L3 programming layer <2026-01-19>
 (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
 (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo
@@ -30,7 +30,7 @@ Package: cmap 2021/02/06 v1.0j CMap support: searchable PDF
 ) (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 <<t1.cmap>>) (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/01/18 v26.1 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/01/26 v26.2 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count283
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2078.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2080.
@@ -40,7 +40,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) o
 LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2086.
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2111.
 \U@D=\dimen149
-\l@unhyphenated=\language5
+\l@unhyphenated=\language6
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/generic/babel/txtbabel.def)
 \bbl@readstream=\read2
 \bbl@dirlevel=\count284
@@ -86,7 +86,7 @@ Package csquotes Info: Redefining alias 'default' -> 'american'.
 ) (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/newtx/newtxtext.sty
 Package: newtxtext 2024/04/01 v1.744(Michael Sharpe) latex and unicode latex support for TeXGyreTermesX
  `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/xpatch/xpatch.sty (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty
-Package: expl3 2026-01-10 L3 programming layer (loader) 
+Package: expl3 2026-01-19 L3 programming layer (loader) 
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count292
@@ -431,7 +431,7 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 \bibhang=\skip64
 \blx@bcfin=\read4
 \blx@bcfout=\write3
-\blx@langwohyphens=\language6
+\blx@langwohyphens=\language7
 \c@mincomprange=\count360
 \c@maxcomprange=\count361
 \c@mincompwidth=\count362
@@ -614,7 +614,7 @@ File: biblatex.cfg
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Document encoding is UTF8 ....
 Package biblatex Info: ... and expl3
-(biblatex)             2026-01-10 L3 programming layer (loader) 
+(biblatex)             2026-01-19 L3 programming layer (loader) 
 (biblatex)             is new enough (at least 2020/04/06),
 (biblatex)             setting 'casechanger=expl3'.
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
@@ -866,173 +866,170 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
 (Font)              scaled to size 12.0pt on input line 83.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
 (Font)              scaled to size 12.0pt on input line 83.
-Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 87.
-Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 89.
-Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 89.
-Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 93.
-Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 95.
- [1{/Users/mariusmercier/Library/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}
-
-
-
-]
-Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 99.
-LaTeX Font Info:    Trying to load font information for OT1+minntx on input line 99.
+LaTeX Font Info:    Trying to load font information for OT1+minntx on input line 97.
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/newtx/ot1minntx.fd
 File: ot1minntx.fd 2023/09/09 v1.1 font definition file for OT1/minntx
 )
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 <<ot1.cmap>>
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 5.5pt on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 5.5pt on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 5.5pt on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 5.5pt on input line 99.
-LaTeX Font Info:    Trying to load font information for U+ntxmia on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
+LaTeX Font Info:    Trying to load font information for U+ntxmia on input line 97.
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/newtx/untxmia.fd
 File: untxmia.fd 2024/04/09 Fontinst v1.933 font definitions for U/ntxmia.
 )
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 5.5pt on input line 99.
-LaTeX Font Info:    Trying to load font information for U+ntxsym on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
+LaTeX Font Info:    Trying to load font information for U+ntxsym on input line 97.
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/newtx/untxsym.fd
 File: untxsym.fd 2023/08/16 Fontinst v1.933 font definitions for U/ntxsym.
 )
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 5.5pt on input line 99.
-LaTeX Font Info:    Trying to load font information for U+ntxsyc on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
+LaTeX Font Info:    Trying to load font information for U+ntxsyc on input line 97.
  (/Users/mariusmercier/Library/TinyTeX/texmf-dist/tex/latex/newtx/untxsyc.fd
 File: untxsyc.fd 2012/04/12 Fontinst v1.933 font definitions for U/ntxsyc.
 )
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 5.5pt on input line 99.
+(Font)              scaled to size 5.5pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 10.0pt on input line 99.
+(Font)              scaled to size 10.0pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 7.3pt on input line 99.
+(Font)              scaled to size 7.3pt on input line 97.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 5.5pt on input line 99.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 7.3pt on input line 129.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 9.0pt on input line 129.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 6.6pt on input line 129.
- [2{/Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc}]
-<../figures/S1-fig-behav-1.pdf, id=140, 505.89pt x 312.16624pt>
-File: ../figures/S1-fig-behav-1.pdf Graphic file (type pdf)
-<use ../figures/S1-fig-behav-1.pdf>
-Package pdftex.def Info: ../figures/S1-fig-behav-1.pdf  used on input line 167.
-(pdftex.def)             Requested size: 219.51863pt x 135.45778pt.
- [3 <../figures/S1-fig-behav-1.pdf>]
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/it' will be
-(Font)              scaled to size 10.0pt on input line 201.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 5.5pt on input line 201.
+(Font)              scaled to size 5.5pt on input line 97.
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 103.
+ [1{/Users/mariusmercier/Library/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}
 
-Overfull \hbox (5.52292pt too wide) detected at line 213
- []$[]  \OML/ntxmi/m/it/10 EIV\LMS/ntxsy/m/n/10 ¹\OML/ntxmi/m/it/10 Query\LMS/ntxsy/m/n/10 º \U/ntxmia/m/it/10 = [] \OML/ntxmi/m/it/10 D[] []$ 
+
+
+{/Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc}]
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 7.3pt on input line 107.
+LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 9.0pt on input line 107.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 6.6pt on input line 107.
+
+Underfull \hbox (badness 1043) in paragraph at lines 125--126
+ []\T1/ntxtlf/b/n/10 Procedure[] \T1/ntxtlf/m/n/10 This ex-per-i-ment repli-cate the paradigm of
  []
 
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 5.5pt on input line 140.
+[2]
+<../figures/S1-fig-behav-1.pdf, id=131, 505.89pt x 312.16624pt>
+File: ../figures/S1-fig-behav-1.pdf Graphic file (type pdf)
+<use ../figures/S1-fig-behav-1.pdf>
+Package pdftex.def Info: ../figures/S1-fig-behav-1.pdf  used on input line 166.
+(pdftex.def)             Requested size: 219.51863pt x 135.45778pt.
+<../figures/S1-fig-model-comparison-1.pdf, id=132, 505.89pt x 312.16624pt>
+File: ../figures/S1-fig-model-comparison-1.pdf Graphic file (type pdf)
+<use ../figures/S1-fig-model-comparison-1.pdf>
+Package pdftex.def Info: ../figures/S1-fig-model-comparison-1.pdf  used on input line 175.
+(pdftex.def)             Requested size: 219.51863pt x 135.45778pt.
+ [3 <../figures/S1-fig-behav-1.pdf> <../figures/S1-fig-model-comparison-1.pdf>] [4]
+<../figures/S2-fig-behav-1.pdf, id=182, 505.89pt x 312.16624pt>
+File: ../figures/S2-fig-behav-1.pdf Graphic file (type pdf)
+<use ../figures/S2-fig-behav-1.pdf>
+Package pdftex.def Info: ../figures/S2-fig-behav-1.pdf  used on input line 240.
+(pdftex.def)             Requested size: 219.51863pt x 135.45778pt.
+ [5 <../figures/S2-fig-behav-1.pdf>]
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting on input line 254.
 
-LaTeX Warning: Reference `fig:fig-model-data' on page 4 undefined on input line 232.
-
-[4]
-
-LaTeX Warning: Reference `fig:fig-model-data' on page 5 undefined on input line 236.
+Underfull \vbox (badness 4582) has occurred while \output is active []
 
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 10.0pt on input line 252.
-[5] [6] [7
+(Font)              scaled to size 10.0pt on input line 261.
+ [6] [7
 
 ] (./cogsci_full_paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `cogsci_full_paper.out' has not changed.
-(rerunfilecheck)             Checksum: 2218F7641257B41AE0B86545DBB3C598;1182.
+(rerunfilecheck)             Checksum: 4241708BDC0E71E127C02F98405006BE;1000.
 Package logreq Info: Writing requests to 'cogsci_full_paper.run.xml'.
 \openout1 = `cogsci_full_paper.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 23807 strings out of 469470
- 411918 string characters out of 5467038
- 1366980 words of memory out of 5000000
- 52062 multiletter control sequences out of 15000+600000
- 697326 words of font info for 112 fonts, out of 8000000 for 9000
+ 23682 strings out of 469453
+ 407488 string characters out of 5466278
+ 1360881 words of memory out of 5000000
+ 51950 multiletter control sequences out of 15000+600000
+ 695968 words of font info for 114 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 89i,11n,112p,2284b,5372s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/txexs.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/txsys.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on cogsci_full_paper.pdf (7 pages, 295367 bytes).
+ 89i,12n,112p,2062b,5372s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/txexs.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/txsys.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></Users/mariusmercier/Library/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on cogsci_full_paper.pdf (7 pages, 355019 bytes).
 PDF statistics:
- 313 PDF objects out of 1000 (max. 8388607)
- 281 compressed objects within 3 object streams
- 71 named destinations out of 1000 (max. 500000)
- 94 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 298 PDF objects out of 1000 (max. 8388607)
+ 261 compressed objects within 3 object streams
+ 64 named destinations out of 1000 (max. 500000)
+ 96 words of extra memory for PDF output out of 10000 (max. 10000000)
 
